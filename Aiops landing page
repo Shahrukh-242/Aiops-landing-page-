@@ -1,0 +1,63 @@
+{
+  "name": "Inquiry",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Applicant's full name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Contact phone number"
+    },
+    "current_qualification": {
+      "type": "string",
+      "enum": [
+        "Intermediate",
+        "Bachelor's",
+        "Master's",
+        "Working Professional"
+      ],
+      "description": "Current education level"
+    },
+    "city": {
+      "type": "string",
+      "description": "City of residence"
+    },
+    "interested_in": {
+      "type": "string",
+      "enum": [
+        "AIOps Level 06",
+        "Cloud Cybersecurity",
+        "DevOps",
+        "Not Sure Yet"
+      ],
+      "description": "Program interest"
+    },
+    "source": {
+      "type": "string",
+      "description": "How they heard about the program"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "contacted",
+        "enrolled",
+        "declined"
+      ],
+      "default": "new",
+      "description": "Application status"
+    }
+  },
+  "required": [
+    "full_name",
+    "email",
+    "phone"
+  ]
+}
